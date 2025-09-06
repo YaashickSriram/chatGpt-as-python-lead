@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "amount": 700.0,
+        "category": "Weekend",
+        "description": "Saturday",
+        "date&time": "2025-09-06 22:02:32.969479"
+    },
+    {
+        "id": 2,
+        "amount": 1000.0,
+        "category": "Fooe",
+        "description": "Outing",
+        "date&time": "22:05 12 06 09 2025"
+    }
+]
