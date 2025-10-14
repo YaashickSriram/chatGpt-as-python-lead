@@ -1,0 +1,202 @@
+                    CATEGORY_L1                                CATEGORY_L2                                CATEGORY_L3
+                    AGRICULTURE                      AGRICULTURAL PRODUCTS                                FERTILIZERS
+                    AGRICULTURE                      AGRICULTURAL PRODUCTS                                  FUMIGANTS
+                    AGRICULTURE                      AGRICULTURAL PRODUCTS                             ORGANIC INPUTS
+                    AGRICULTURE                      AGRICULTURAL SERVICES                            AERIAL SPRAYING
+                    AGRICULTURE                      AGRICULTURAL SERVICES                               LAB ANALYSIS
+                    AGRICULTURE                          HEALTH SUPPLEMENT                                  ADDITIVES
+                    AGRICULTURE                          HEALTH SUPPLEMENT                                     OTHERS
+                    AGRICULTURE                          HEALTH SUPPLEMENT                                   VACCINES
+                    AGRICULTURE                          HEALTH SUPPLEMENT                                   VITAMINS
+                    AGRICULTURE                     IMPORTED RAW MATERIALS                          AGRICULTURE GOODS
+                    AGRICULTURE                     IMPORTED RAW MATERIALS                                 DRIED SEED
+              BUSINESS SERVICES                              ENTERTAINMENT                              ENTERTAINMENT
+              BUSINESS SERVICES                OFFICE EQUIPMENT & SUPPLIES                           OFFICE EQUIPMENT
+              BUSINESS SERVICES                OFFICE EQUIPMENT & SUPPLIES                OFFICE EQUIPMENT & SUPPLIES
+              BUSINESS SERVICES                OFFICE EQUIPMENT & SUPPLIES                           OFFICE FURNITURE
+              BUSINESS SERVICES                OFFICE EQUIPMENT & SUPPLIES                            OFFICE PRINTERS
+              BUSINESS SERVICES                OFFICE EQUIPMENT & SUPPLIES                     OTHER OFFICE EQUIPMENT
+              BUSINESS SERVICES                OFFICE EQUIPMENT & SUPPLIES                                 STATIONERY
+              BUSINESS SERVICES                OFFICE EQUIPMENT & SUPPLIES                              TONER AND INK
+              BUSINESS SERVICES                      PROFESSIONAL SERVICES     ACCOUNTING/FINANCIAL/AUDIT/TAX SERVICE
+              BUSINESS SERVICES                      PROFESSIONAL SERVICES                                 CONSULTING
+              BUSINESS SERVICES                      PROFESSIONAL SERVICES                                ENGINEERING
+              BUSINESS SERVICES                      PROFESSIONAL SERVICES                                      LEGAL
+              BUSINESS SERVICES                      PROFESSIONAL SERVICES                OTHER PROFESSIONAL SERVICES
+              BUSINESS SERVICES                      PROFESSIONAL SERVICES                 PATENTS & APPROVALS BODIES
+              BUSINESS SERVICES                          SALES & MARKETING                            MARKET RESEARCH
+              BUSINESS SERVICES                          SALES & MARKETING                        MEDIA & ADVERTISING
+              BUSINESS SERVICES                          SALES & MARKETING                           MEETING & EVENTS
+              BUSINESS SERVICES                          SALES & MARKETING                    OTHER SALES & MARKETING
+              BUSINESS SERVICES                          SALES & MARKETING                                  PROMOTION
+              BUSINESS SERVICES                          SALES & MARKETING                          SALES & MARKETING
+              BUSINESS SERVICES                          SALES & MARKETING                  SALES SERVICE AND SUPPORT
+              BUSINESS SERVICES                                     TRAVEL                                    AIRFARE
+              BUSINESS SERVICES                                     TRAVEL                          CAR RENTAL/ TAXIS
+              BUSINESS SERVICES                                     TRAVEL                           GROUND TRANSPORT
+              BUSINESS SERVICES                                     TRAVEL                                      HOTEL
+              BUSINESS SERVICES                                     TRAVEL                                       MEAL
+              BUSINESS SERVICES                                     TRAVEL                               OTHER TRAVEL
+              BUSINESS SERVICES                                     TRAVEL                              TRAVEL AGENCY
+              BUSINESS SERVICES                                     TRAVEL        VISA OR AUXILIARY DOCUMENT SERVICES
+               CAPITAL PROJECTS                                  BUILDINGS                     REAL ESTATE INVESTMENT
+               CAPITAL PROJECTS           CIVIL ENGINEERING & CONSTRUCTION           CIVIL ENGINEERING & CONSTRUCTION
+               CAPITAL PROJECTS                    OTHER CAPITAL EQUIPMENT                    OTHER CAPITAL EQUIPMENT
+               CAPITAL PROJECTS                            PLANT EQUIPMENT                FIXED MACHINERY & EQUIPMENT
+               CAPITAL PROJECTS                            PLANT EQUIPMENT                              STORAGE TANKS
+             ENERGY & UTILITIES                                ELECTRICITY                                ELECTRICITY
+             ENERGY & UTILITIES                                OIL AND GAS                                     DIESEL
+             ENERGY & UTILITIES                                OIL AND GAS                         GASOLINE OR PETROL
+             ENERGY & UTILITIES                                OIL AND GAS              LIQUEFIED PETROLEUM GAS (LPG)
+             ENERGY & UTILITIES                                OIL AND GAS                                NATURAL GAS
+             ENERGY & UTILITIES                                OIL AND GAS                                OIL AND GAS
+             ENERGY & UTILITIES                                OIL AND GAS                          OTHER OIL AND GAS
+             ENERGY & UTILITIES                               WATER/SEWAGE                                OTHER WATER
+             ENERGY & UTILITIES                               WATER/SEWAGE                            WATER TREATMENT
+     FACILITIES AND MAINTENANCE             FACILITIES & MAINTENANCE GOODS        CLEANING /JANITORIAL EQUIPMENT - FM
+     FACILITIES AND MAINTENANCE             FACILITIES & MAINTENANCE GOODS                        JANITORIAL SUPPLIES
+     FACILITIES AND MAINTENANCE             FACILITIES & MAINTENANCE GOODS       OTHER FACILITIES & MAINTENANCE GOODS
+     FACILITIES AND MAINTENANCE             FACILITIES & MAINTENANCE GOODS                           UNIFORMS AND PPE
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES      ALARM AND SECURITY SYSTEM MAINTENANCE
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                           BUILDING LEASING
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES              BUILDING MAINTENANCE SERVICES
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES           CATERING/ BANQUET/ FOOD SERVICES
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                               CONSTRUCTION
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES             ELEVATOR/ESCALATOR MAINTENANCE
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES FACILITY MANAGEMENT & MAINTENANCE SERVICES
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                            FIRE AND SAFETY
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                  FURNITURE AND FURNISHINGS
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES            HVAC EQUIPMENT MAINTENANCE - FM
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                        JANITORIAL SERVICES
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                  MOVING & STORAGE SERVICES
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                  OTHER FACILITY MANAGEMENT
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                      PEST CONTROL SERVICES
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                     POOL & SPA MAINTENANCE
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                          PRINTING SERVICES
+     FACILITIES AND MAINTENANCE FACILITY MANAGEMENT & MAINTENANCE SERVICES                          SECURITY SERVICES
+     FACILITIES AND MAINTENANCE SECURITY/SURVEILLANCE SYSTEMS AND SUPPLIES                      CCTV SECURITY CAMERAS
+     FACILITIES AND MAINTENANCE SECURITY/SURVEILLANCE SYSTEMS AND SUPPLIES SECURITY/SURVEILLANCE SYSTEMS AND SUPPLIES
+HR - BENEFITS, TEMPS & SERVICES                   COMPENSATION OR BENEFITS                   COMPENSATION OR BENEFITS
+HR - BENEFITS, TEMPS & SERVICES                   COMPENSATION OR BENEFITS     LIFE AND HEALTH AND ACCIDENT INSURANCE
+HR - BENEFITS, TEMPS & SERVICES                   COMPENSATION OR BENEFITS                           MEDICAL SERVICES
+HR - BENEFITS, TEMPS & SERVICES                   COMPENSATION OR BENEFITS             OTHER COMPENSATION OR BENEFITS
+HR - BENEFITS, TEMPS & SERVICES                   COMPENSATION OR BENEFITS                            OTHER INSURANCE
+HR - BENEFITS, TEMPS & SERVICES                          CONTRACT SERVICES                            CONTRACT LABOUR
+HR - BENEFITS, TEMPS & SERVICES                          CONTRACT SERVICES                      TEMPORARY CONTRACTORS
+HR - BENEFITS, TEMPS & SERVICES                                HR SERVICES               EMPLOYEE ENGAGEMENT SERVICES
+HR - BENEFITS, TEMPS & SERVICES                                HR SERVICES                          OTHER HR SERVICES
+HR - BENEFITS, TEMPS & SERVICES                                HR SERVICES              PAYROLL ADMINSTRATIVE SERVICE
+HR - BENEFITS, TEMPS & SERVICES                                HR SERVICES                     TRAINING & DEVELOPMENT
+HR - BENEFITS, TEMPS & SERVICES                       RECRUITMENT SERVICES                           HEALTH SCREENING
+HR - BENEFITS, TEMPS & SERVICES                       RECRUITMENT SERVICES                       RECRUITMENT SERVICES
+HR - BENEFITS, TEMPS & SERVICES                                   TRAINING                                   TRAINING
+         IMPORTED RAW MATERIALS                     IMPORTED RAW MATERIALS                          AGRICULTURE GOODS
+                             IT                                IT HARDWARE                          COMPUTER DISPLAYS
+                             IT                                IT HARDWARE             COMPUTER PARTS AND ACCESSORIES
+                             IT                                IT HARDWARE                                  COMPUTERS
+                             IT                                IT SERVICES                              IT CONSULTING
+                             IT                                IT SERVICES                                IT SERVICES
+                             IT                                IT SOFTWARE        BUSINESS FUNCTION SPECIFIC SOFTWARE
+                             IT                          TELECOM EQUIPMENT                           TELECOM HARDWARE
+                             IT                           TELECOM SERVICES                          INTERNET SERVICES
+                             IT                           TELECOM SERVICES                     OTHER TELECOM SERVICES
+                      LOGISTICS                                    CUSTOMS                  CUSTOMS BROKERAGE SERVICE
+                      LOGISTICS                                    CUSTOMS                               CUSTOMS DUTY
+                      LOGISTICS                                      FLEET                            AUTOMOTIVE FUEL
+                      LOGISTICS                                      FLEET                    CAR MAINTENANCE & LEASE
+                      LOGISTICS                                      FLEET                                OTHER FLEET
+                      LOGISTICS                                      FLEET                           TIRES AND SPARES
+                      LOGISTICS                                      FLEET                            VEHICLE LEASING
+                      LOGISTICS                                      FLEET                VEHICLE PARTS & ACCESSORIES
+                      LOGISTICS                                      FLEET                           VEHICLE PURCHASE
+                      LOGISTICS                                      FLEET                VEHICLE REPAIR & MAINTENACE
+                      LOGISTICS                                    FREIGHT                FREIGHT FORWARDERS SERVICES
+                      LOGISTICS                                    FREIGHT                               RAIL FREIGHT
+                      LOGISTICS                                    FREIGHT                               ROAD FREIGHT
+                      LOGISTICS                                    FREIGHT                                SEA FREIGHT
+                      LOGISTICS           INTERNATIONAL TRANSPORT OF GOODS           INTERNATIONAL TRANSPORT OF GOODS
+                      LOGISTICS              MATERIAL PACKING AND HANDLING                       LOADING & OFFLOADING
+                      LOGISTICS                            OTHER LOGISTICS                            OTHER LOGISTICS
+                      LOGISTICS                          TERMINAL SERVICES                    OTHER TERMINAL SERVICES
+                      LOGISTICS                         TRANSPORT OF GOODS                   OTHER TRANSPORT OF GOODS
+                      LOGISTICS                 WAREHOUSING & DISTRIBUTION                  3RD PARTY LOGISTICS (3PL)
+                      LOGISTICS                 WAREHOUSING & DISTRIBUTION                               DISTRIBUTION
+                      LOGISTICS                 WAREHOUSING & DISTRIBUTION                                WAREHOUSING
+                            MRO                                      FLEET                VEHICLE PARTS & ACCESSORIES
+                            MRO                                      FLEET                           VEHICLE PURCHASE
+                            MRO                                      FLEET                VEHICLE REPAIR & MAINTENACE
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                  ABRASIVES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                  ADHESIVES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                          BUILDING SUPPLIES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                          CHEMICALS & LUBES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                      CONSTRUCTION MATERIAL
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                 ELECTRICAL
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                 ELECTRODES
+                            MRO                   MRO EQUIPMENT & SUPPLIES            ELECTRONICS AND INSTRUMENTATION
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                 FILTRATION
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                FLUID POWER
+                            MRO                   MRO EQUIPMENT & SUPPLIES                   GASKETS/ SEALS/ BUSHINGS
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                 GENERATORS
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                 HAND TOOLS
+                            MRO                   MRO EQUIPMENT & SUPPLIES                       HARDWARE & FASTENERS
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                       HVAC
+                            MRO                   MRO EQUIPMENT & SUPPLIES   INDUSTRIAL CLEANING EQUIPMENT & SUPPLIES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                           INDUSTRIAL GASES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                        INDUSTRIAL SUPPLIES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                           INJECTION MOULDS
+                            MRO                   MRO EQUIPMENT & SUPPLIES            LABORATORY EQUIPMENT & SUPPLIES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                          MATERIAL HANDLING
+                            MRO                   MRO EQUIPMENT & SUPPLIES                      MECHANICAL COMPONENTS
+                            MRO                   MRO EQUIPMENT & SUPPLIES                   MRO EQUIPMENT & SUPPLIES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                        OTHER MRO EQUIPMENT
+                            MRO                   MRO EQUIPMENT & SUPPLIES                                    PALLETS
+                            MRO                   MRO EQUIPMENT & SUPPLIES            PIPES, TUBES, VALVES & FITTINGS
+                            MRO                   MRO EQUIPMENT & SUPPLIES                   PLANT EQUIPMENT & SPARES
+                            MRO                   MRO EQUIPMENT & SUPPLIES         POWER TRANSMISSION & BEARING (PTB)
+                            MRO                   MRO EQUIPMENT & SUPPLIES                        PUMPS & COMPRESSORS
+                            MRO                   MRO EQUIPMENT & SUPPLIES                            SAFETY SUPPLIES
+                            MRO                   MRO EQUIPMENT & SUPPLIES                             STEEL PRODUCTS
+                            MRO                   MRO EQUIPMENT & SUPPLIES           TEST EQUIPMENT & INSTRUMENTATION
+                            MRO                               MRO SERVICES           BUILDING REPAIR AND CONSTRUCTION
+                            MRO                               MRO SERVICES           EQUIPMENT MAINTENANCE AND REPAIR
+                            MRO                               MRO SERVICES                           EQUIPMENT RENTAL
+                            MRO                               MRO SERVICES                      FABRICATIONS SERVICES
+                            MRO                               MRO SERVICES                       MAINTENANCE SERVICES
+                            MRO                               MRO SERVICES                         OTHER MRO SERVICES
+                            MRO                               MRO SERVICES                                   PLUMBING
+            NOT YET CATEGORISED                        NOT YET CATEGORISED                        NOT YET CATEGORISED
+                      PACKAGING                         PACKAGING SUPPLIES                        CARTONS & LAMINATES
+                      PACKAGING                         PACKAGING SUPPLIES                   OTHER PACKAGING SUPPLIES
+                      PACKAGING                         PACKAGING SUPPLIES                             PACKAGING BAGS
+                      PACKAGING                         PACKAGING SUPPLIES                       PACKAGING CONTAINERS
+                      PACKAGING                         PACKAGING SUPPLIES                           PACKAGING LABELS
+                      PACKAGING                         PACKAGING SUPPLIES                           PACKING MATERIAL
+                      PACKAGING                         PACKAGING SUPPLIES                               PLASTIC BAGS
+                      PACKAGING                         PACKAGING SUPPLIES                              PLASTIC FILMS
+                      PACKAGING                         PACKAGING SUPPLIES                     PROTECTING/ CUSHIONING
+                      PACKAGING                         PACKAGING SUPPLIES                    SECURING TIES & THREADS
+                      PACKAGING                         PACKAGING SUPPLIES                     TAPE & TAPE DISPENSERS
+                      PACKAGING                                    PALLETS                                    PALLETS
+              TRADING MATERIALS                                COMMODITIES                                      BEANS
+              TRADING MATERIALS                                COMMODITIES                                    CASHEWS
+              TRADING MATERIALS                                COMMODITIES                                      COCOA
+              TRADING MATERIALS                                COMMODITIES                                     COFFEE
+              TRADING MATERIALS                                COMMODITIES                   CORN / COTTON / SOYABEAN
+              TRADING MATERIALS                                COMMODITIES                                     COTTON
+              TRADING MATERIALS                                COMMODITIES                                EDIBLE OILS
+              TRADING MATERIALS                                COMMODITIES                  OTHER (CORN POWDER, ETC.)
+              TRADING MATERIALS                                COMMODITIES                             PULSES (INDIA)
+              TRADING MATERIALS                                COMMODITIES                                     QUINAO
+              TRADING MATERIALS                                COMMODITIES                                       RICE
+              TRADING MATERIALS                                COMMODITIES                                     RUBBER
+              TRADING MATERIALS                                COMMODITIES                                       SALT
+              TRADING MATERIALS                                COMMODITIES                                     SESAME
+              TRADING MATERIALS                                COMMODITIES                                       SOAP
+              TRADING MATERIALS                                COMMODITIES                                    SOYBEAN
+              TRADING MATERIALS                                COMMODITIES                                      SUGAR
+              TRADING MATERIALS                                COMMODITIES                                      WHEAT
+              TRADING MATERIALS                             FINISHED GOODS                             FINISHED GOODS
+              TRADING MATERIALS                        OUTSOURCED SERVICES                                    GINNERY
+              TRADING MATERIALS                        OUTSOURCED SERVICES                            TOLL PROCESSING
+              TRADING MATERIALS                          TRADING MATERIALS                                    CASHEWS
+              TRADING MATERIALS                          TRADING MATERIALS                                    SOYBEAN
